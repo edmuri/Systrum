@@ -1,0 +1,7 @@
+/* Pages/Styles/LandingPage.css */
+@import '../../styles/variables.css';
+
+.landing-page {
+  min-height: 100vh;
+  background: var(--background-primary);
+}
